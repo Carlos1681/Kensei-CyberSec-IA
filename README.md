@@ -1,3 +1,7 @@
+Prompt utilizado:
+
+**"Crie um arquivo README.md com uma documentação técnica, bem estruturado e visualmente atraente, com uma estrutura inicial desse projeto no README. Após isso faça o add, commit e push para o repositório no GitHub"**
+
 # Kensei CyberSec IA
 
 Uma base inicial para um projeto de inteligencia artificial aplicada a ciberseguranca, com foco em analise assistida, automacao operacional e organizacao modular para evolucao segura.
